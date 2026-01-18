@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+  font-family: "Inter", sans-serif;
+
+}
+header{
+        background-color: #111111;
+
+}
+.header_container{
+    max-width: 1100px;
+    margin: 0 auto;
+    color:#FFFFFF;
+}
+
+.btn{
+    background-color: #E6533C;
+    padding:8px 20px;
+    border-radius: 46px;
+    font-weight:600;
+    color: #FFFFFF;
+}
+/* header style */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid sandybrown; */
+    padding: 50px 0;
+}
+nav h3{
+    font-size: 2rem;
+    color: #E6533C;
+    font-style: italic;
+}
+ul{
+    width: 465px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ffffff48;
+    border-radius: 50px;
+    padding:  10px;
+    padding-left: 0;
+    padding-right: 15px;
+  
+}
+li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color:#FFFFFF;
+}
+
+#menu{
+    display: none;
+}
+.text_container{
+    margin-top: 50px;
+}
+.header_p{
+    max-width: 540px;
+    color: rgba(255, 255, 255, 0.507);
+    margin: 20px 0;
+    font-size: 1.130rem;
+    line-height: 1.5;
+}
+.text_container h1{
+    font-size: 4.5rem;
+}
+.header_btn{
+   gap: 18px;
+    display: flex;
+    margin-top: 40px;
+}
+.fast_btn{
+    padding: 15px 30px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    border: none;
+}
+.sec_btn{
+    padding: 15px 38px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    background: transparent;
+    border: 1px solid white;
+}
+.header_item{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* img_container */
+
+.img_container{
+position: relative;
+}
+.f500{
+max-width: 200px;
+background-color: #77777759;
+padding: 20px;
+border-radius:12px ;
+position: absolute;
+top: 100px;
+right: -50px;
+}
+.f500 h4{
+    font-size: 2rem;
+    font-weight:900;
+}
+.f500 p{
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+.cercle{
+    background-color:#E6533C;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.f350{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    max-width: 230px;
+    background-color: #77777759;
+    padding: 20px;
+    border-radius:12px ;
+    position: absolute;
+    bottom: 50px;
+    left: -100px;
+}
+.f350 h4{
+    font-size: 2rem;
+    font-weight:900;
+}
+.f350 p{
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+
+
+
+/* ১. ট্যাবলেটের জন্য (সর্বোচ্চ ৭৬৮ পিক্সেল) */
+@media screen and (max-width: 768px) {
+      nav{
+        /* justify-content: space-around;
+        align-items: center; */
+        width: 80%;
+        margin: 0 auto;
+        align-items: center;
+    }
+    ul{
+    display: none;
+}
+
+#menu{
+    display: inline-block;
+}
+    .header_item{
+        max-width: 730px;
+    flex-direction: column;
+    /* margin: 0 auto; */
+    align-items: center;
+}
+}
+
+/* ২. মোবাইলের জন্য (সর্বোচ্চ ৪৮০ পিক্সেল) */
+@media screen and (max-width: 480px) {
+
+    nav{
+        /* justify-content: space-around;
+        align-items: center; */
+        width: 80%;
+        margin: 0 auto;
+        align-items: center;
+    }
+    ul{
+    display: none;
+}
+
+#menu{
+    display: inline-block;
+}
+.header_item{
+    flex-direction: column;
+}
+.text_container>h1{
+    font-size: 2.5rem;
+    /* text-align: center; */
+    margin-left: 20px;
+}    
+
+.header_p{
+    max-width: 270px;
+    margin-left: 20px;
+}
+
+}
+/* ৩. স্পেসিফিক ছোট ফোনের জন্য (ঐচ্ছিক - ৩২০ পিক্সেল) */
+@media screen and (max-width: 320px) {
+
+}
